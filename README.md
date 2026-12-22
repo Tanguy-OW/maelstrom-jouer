@@ -11,11 +11,16 @@
 Chaque zip contient un fichier LISEZ-MOI avec les commandes et les règles.
 
 ## Au menu
-- 4 cartes : la Baie du Kraken, le Port de contrebande, le Lagon des Marées et le Bassin d'essai.
-- 5 modes : Chacun pour soi, Équipes, l'Œil du kraken, Course et Coffres volés.
+- 8 cartes : la Baie du Kraken, le Port de contrebande, le Lagon des Marées, le Bassin d'essai, et quatre nouvelles, chacune avec son danger : le Maelström (un gouffre qui aspire), l'Île du Volcan (des bombes de lave), la Banquise (des icebergs à pousser) et les Rapides du Serpent (un fleuve qui emporte).
+- 13 modes, en trois familles :
+  - Batailles : Chacun pour soi, Dernier survivant, Équipes 2 contre 2, Le Colosse, L'Arsenal ;
+  - Butin : Pièces d'or, L'Idole d'or, Coffres volés, L'Œil du kraken ;
+  - Courses et fête : La Course, Course à élimination, Le Baril maudit, La Chasse aux canards.
+- 4 Coupes : quatre manches à la suite, des points selon la place.
+- Un équipage à parer : capitaines, voiles et emblèmes à ouvrir en jouant. Aucune parure ne rend plus fort.
+- Trois niveaux d'ordinateurs, réglables à la pause.
 - 9 armes, réparties dans deux sortes de caisses :
   - caisse ivoire, arme principale (gâchettes) ;
   - caisse violette, arme secondaire (bouton A).
 
-Prototype du 18 décembre 2026, en cours de test.
-
+Version du 22 décembre 2026, en cours de test.
